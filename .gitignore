@@ -1,0 +1,28 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Raw AFP input catalogs
+afp.*.txt
+afp.*.sig
+
+# Generated intermediate and output data
+*.parquet
+*.pkl
+*.npy
+*.npz
+*.csv
+box_family_*.txt
+pso_results_*.json
+bootstrap_res_*.json
+*.png
+*.pdf
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
